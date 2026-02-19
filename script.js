@@ -53,7 +53,7 @@ function conta(){
 }
 
 function filtro(){
-    const filtrar = menuOptions.filter(item => (item.vegan)? true : false)
+    const filtrar = menuOptions.filter(item => item.vegan)
     mostrar(filtrar)
 }
 
